@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Simple, warm BBQ design system. All colors HSL. */
+@layer base {
+  :root {
+    --background: 36 30% 97%;
+    --foreground: 20 30% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 20 30% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 30% 12%;
+
+    /* Smoky ember red */
+    --primary: 12 75% 42%;
+    --primary-foreground: 36 30% 97%;
+
+    --secondary: 36 25% 92%;
+    --secondary-foreground: 20 30% 12%;
+
+    --muted: 36 20% 94%;
+    --muted-foreground: 20 12% 40%;
+
+    --accent: 28 60% 45%;
+    --accent-foreground: 36 30% 97%;
+
+    --destructive: 0 75% 50%;
+    --destructive-foreground: 36 30% 97%;
+
+    --border: 30 15% 88%;
+    --input: 30 15% 88%;
+    --ring: 12 75% 42%;
+
+    --radius: 0.5rem;
+
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'Inter', sans-serif;
+  }
+
+  .dark {
+    --background: 20 20% 8%;
+    --foreground: 36 30% 95%;
+    --card: 20 20% 11%;
+    --card-foreground: 36 30% 95%;
+    --primary: 12 80% 55%;
+    --primary-foreground: 20 20% 8%;
+    --secondary: 20 15% 16%;
+    --secondary-foreground: 36 30% 95%;
+    --muted: 20 15% 16%;
+    --muted-foreground: 36 10% 65%;
+    --accent: 28 70% 55%;
+    --accent-foreground: 20 20% 8%;
+    --border: 20 15% 20%;
+    --input: 20 15% 20%;
+    --ring: 12 80% 55%;
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  html { font-family: var(--font-body); }
+  body { @apply bg-background text-foreground antialiased; }
+  h1, h2, h3, .display { font-family: var(--font-display); letter-spacing: -0.01em; }
+}
